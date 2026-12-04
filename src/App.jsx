@@ -44,8 +44,8 @@ const sessions = [
     id: 'empleo',
     number: '03',
     // Cuando se acuerde la fecha, cámbiala aquí (ej. 'Sáb 8 de noviembre · 17:00') y marca done: true al terminar.
-    dateLabel: 'Por definir',
-    done: false,
+    dateLabel: 'Jue 26 de noviembre · 20:00',
+    done: true,
     slides: '/presentacion/noche-3/',
     kit: '#kit-cv',
     name: 'Tu kit para CV y entrevistas',
@@ -974,12 +974,35 @@ function CaseStudy() {
           <p>El sitio no muestra nombres ni datos de las mentoradas ni de la coordinación del programa. Las metas y la bitácora se guardan solo en el navegador de cada persona.</p>
         </section>
 
+        <section aria-labelledby="c5b"><h2 id="c5b">Las tres noches</h2>
+          <p>El micrositio acompañó tres sesiones en línea, cada una con su presentación interactiva hecha con HTML, CSS y JavaScript.</p>
+          <ul>
+            <li><strong>Noche 1 · Soñar en grande:</strong> Misión 0 con IA, una meta SMART con base en la investigación de Locke y Latham, y la constelación de fortalezas.</li>
+            <li><strong>Noche 2 · Trazar el camino:</strong> cinco herramientas con acción en vivo (aprendizaje con propósito, voluntariado, networking, mentoría y organización), la ruta del semestre y el registro de logros.</li>
+            <li><strong>Noche 3 · Despegar:</strong> identidad profesional en una frase, CV en formato Harvard, LinkedIn, entrevista con STAR, «¿aplico o no?» y una skill de Gemini para mejorar el CV y practicar entrevistas, que se quedó con ellas.</li>
+            <li><strong>Ruta personalizada:</strong> cada mentorada recibió su ruta del semestre, con becas y oportunidades elegidas para su meta y los pasos para aplicar.</li>
+          </ul>
+        </section>
+
         <section aria-labelledby="c6"><h2 id="c6">Resultados</h2>
-          <p className="pending">Pendiente: al cierre de las mentorías (finales de noviembre) agregaré la retroalimentación anónima del grupo.</p>
+          <p>Evidencia cualitativa: lo que el grupo expresó al cierre y lo que observé como mentora. No se midió con instrumentos.</p>
+          <ul>
+            <li><strong>Herramientas nuevas:</strong> conocieron recursos que no usaban para preparar entrevistas, buscar empleo y encontrar becas y oportunidades.</li>
+            <li><strong>Claridad:</strong> salieron con más claridad sobre hacia dónde ir y con una ruta concreta para el semestre.</li>
+            <li><strong>Confianza:</strong> ganaron certeza en sus propias habilidades al nombrar sus logros sin minimizarlos.</li>
+            <li><strong>Sentido:</strong> encontraron un hilo entre su vida profesional y lo que quieren construir.</li>
+            <li><strong>Entregables:</strong> micrositio accesible, tres presentaciones interactivas, kits de desarrollo profesional y de CV, rutas personalizadas y una skill de Gemini.</li>
+          </ul>
         </section>
 
         <section aria-labelledby="c7"><h2 id="c7">Aprendizajes</h2>
-          <p className="pending">Pendiente.</p>
+          <ol>
+            <li><strong>Herramientas útiles desde el primer momento.</strong> El grupo pidió recursos concretos; desde la segunda noche, cada sesión dejó algo usable y acciones hechas en vivo.</li>
+            <li><strong>Diseño centrado en las personas.</strong> Cada pieza respondió a una necesidad: acceso desde el celular, privacidad, lenguaje cercano y una ruta personalizada.</li>
+            <li><strong>Decir para qué es el espacio.</strong> Tras la primera noche aprendí a abrir cada sesión con un encuadre explícito: qué se llevan y cómo lo haremos.</li>
+            <li><strong>Probar la IA antes de entregarla.</strong> La skill inventó logros en su primera versión; las reglas y las pruebas de comportamiento la hicieron confiable.</li>
+            <li><strong>Para la siguiente ronda:</strong> empezar por la trayectoria (de dónde vengo) antes de la meta, y preguntar expectativas antes de la primera sesión.</li>
+          </ol>
         </section>
       </main>
       <footer className="site-footer">
