@@ -996,7 +996,7 @@ function CaseStudy() {
             <li><strong>Claridad:</strong> salieron con más claridad sobre hacia dónde ir y con una ruta concreta para el semestre.</li>
             <li><strong>Confianza:</strong> ganaron certeza en sus propias habilidades al nombrar sus logros sin minimizarlos.</li>
             <li><strong>Sentido:</strong> encontraron un hilo entre su vida profesional y lo que quieren construir.</li>
-            <li><strong>Entregables:</strong> micrositio accesible, tres presentaciones interactivas, kits de desarrollo profesional y de CV, rutas personalizadas y una skill de Gemini.</li>
+            <li><strong>Entregables:</strong> micrositio accesible, tres presentaciones interactivas, rutas personalizadas y una skill de Gemini. Herramientas que se quedan con ellas: meta SMART exportable a Word y su guía a fondo, constelación con astrolabio descargable, bitácora, respiración guiada, ruta del semestre en PDF, registro de logros, mensajes listos para hacer networking, plantilla de CV en formato Harvard, prompts para adaptar el CV, historia STAR y «¿aplico o no?».</li>
           </ul>
         </section>
 
