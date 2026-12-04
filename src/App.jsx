@@ -521,6 +521,7 @@ function Microsite() {
 
   const nextSession = sessions.find((session) => !session.done) ?? sessions[sessions.length - 1];
   const nextDefined = nextSession.dateLabel !== 'Por definir';
+  const allDone = sessions.every((session) => session.done);
 
   useEffect(() => { saveLocal('becalas-smart', smart); }, [smart]);
 
@@ -608,11 +609,15 @@ function Microsite() {
                 <StarDivider />
                 <p className="book-lede">Un pequeño libro para nuestras mentorías: cuatro capítulos para mirar el cielo, hacer preguntas y armar caminos.</p>
                 <div className="nights" aria-label={`Noches de observación: ${sessions.filter((x) => x.done).length} de 3 completadas`} role="img">
-                  <svg viewBox="0 0 160 48" aria-hidden="true"><path d="M14 34 L80 12 L146 30" />{sessions.map((x, i) => <circle key={x.id} cx={[14, 80, 146][i]} cy={[34, 12, 30][i]} r={x === nextSession ? 7 : 5} className={x.done ? 'done' : x === nextSession ? 'next' : ''} />)}</svg>
-                  <span>Noche {sessions.indexOf(nextSession) + 1} de 3</span>
+                  <svg viewBox="0 0 160 48" aria-hidden="true"><path d="M14 34 L80 12 L146 30" />{sessions.map((x, i) => <circle key={x.id} cx={[14, 80, 146][i]} cy={[34, 12, 30][i]} r={!allDone && x === nextSession ? 7 : 5} className={x.done ? 'done' : x === nextSession ? 'next' : ''} />)}</svg>
+                  <span>{allDone ? 'Tres noches completadas' : `Noche ${sessions.indexOf(nextSession) + 1} de 3`}</span>
                 </div>
               </div>
-              <p className="next-note" id="proxima"><span aria-hidden="true">☾</span> <strong>Próxima sesión:</strong> {nextDefined ? nextSession.dateLabel : 'por definir, la acordamos juntas en el grupo'}.</p>
+              {allDone ? (
+                <p className="next-note" id="proxima"><span aria-hidden="true">☾</span> <strong>Completamos las tres noches.</strong> Tus herramientas, tu ruta y las presentaciones se quedan aquí para que vuelvas cuando las necesites.</p>
+              ) : (
+                <p className="next-note" id="proxima"><span aria-hidden="true">☾</span> <strong>Próxima sesión:</strong> {nextDefined ? nextSession.dateLabel : 'por definir, la acordamos juntas en el grupo'}.</p>
+              )}
               <nav className="quick-kit" aria-labelledby="quick-kit-title">
                 <h2 id="quick-kit-title" className="quick-kit-title">Tus herramientas, a un toque</h2>
                 <ul>
